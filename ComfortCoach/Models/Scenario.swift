@@ -83,3 +83,19 @@ struct Scenario: Identifiable, Hashable, Codable {
     static func == (lhs: Scenario, rhs: Scenario) -> Bool { lhs.id == rhs.id }
     func hash(into hasher: inout Hasher) { hasher.combine(id) }
 }
+
+extension Scenario {
+    private static let customPrefix = "custom-"
+
+    var isCustom: Bool { id.hasPrefix(Self.customPrefix) }
+
+    /// A case the user writes about someone they actually want to comfort.
+    static func custom(relationship: String, utterance: String, category: ScenarioCategory) -> Scenario? {
+        let who = relationship.trimmingCharacters(in: .whitespacesAndNewlines)
+        let line = utterance.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !who.isEmpty, !line.isEmpty else { return nil }
+        return Scenario(id: customPrefix + UUID().uuidString, category: category, difficulty: .medium,
+                        title: line, relationship: who, situation: "", utterance: line,
+                        trap: "", modelAnswers: [], focusPoints: [])
+    }
+}

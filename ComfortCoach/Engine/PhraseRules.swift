@@ -268,6 +268,25 @@ enum PhraseRules {
     // MARK: - Harmful literals
 
     static let harmful: [PhrasePattern] = [
+        // The lines the cases themselves warn about. Every quoted trap must be caught (see TrapTests).
+        PhrasePattern(.minimizing, weight: 2, rewrite: "그 생각이 자꾸 드는구나",
+                      cancelIfFollowedBy: ["말은안", "말안할", "말은하지", "라는말", "말안하"], [
+            "최선을다했", "아무도안다쳤", "착한사람이", "실력좋잖", "잘하잖아",
+        ]),
+        PhrasePattern(.minimizing, weight: 2, rewrite: "지금은 다음 얘기 안 해도 돼",
+                      cancelIfFollowedBy: ["말은안", "말안할", "말은하지", "라는말", "말안하"], [
+            "다른길이있", "다른길도있", "더좋은사람만", "좋은사람만날", "좋은사람나타", "좋은경험이", "좋은경험했",
+            "애들은다", "애들다그",
+        ]),
+        PhrasePattern(.minimizing, weight: 2, rewrite: "요즘은 어떤 순간이 제일 힘들어?", [
+            "이제좀괜찮", "이제괜찮아졌", "이제괜찮지", "이제는괜찮",
+        ]),
+        PhrasePattern(.advising, weight: 2, rewrite: "지금 뭐가 제일 걱정돼?", [
+            "한번더해봐", "다시해봐", "다시도전", "그만해도돼", "그만둬도돼",
+            "쉬어야지", "좀쉬어", "푹쉬어", "운동해봐", "운동좀",
+        ]),
+        // Heavier than the helpful "연락해", which covers the same words.
+        PhrasePattern(.advising, weight: 4, rewrite: "그동안 연락할까 말까 많이 고민했겠다", ["연락해봐", "연락해보"]),
         PhrasePattern(.minimizing, weight: 3,
                       rewrite: "지금은 안 괜찮은 게 당연해",
                       cancelIfFollowedBy: ["말은안", "말안할", "말은하지", "라는말", "말안하"],

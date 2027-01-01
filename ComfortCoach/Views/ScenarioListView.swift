@@ -1,8 +1,12 @@
+import LeeoKit
 import SwiftUI
 
 struct ScenarioListView: View {
     @State private var selectedCategory: ScenarioCategory?
     @State private var practiceTarget: Scenario?
+    @State private var writingCase = false
+    @State private var writtenCase: Scenario?
+    @AppStorage(LeeoPreview.key("case.custom")) private var customCasePreview = false
 
     private var filtered: [Scenario] {
         guard let selectedCategory else { return ScenarioLibrary.all }
@@ -24,12 +28,25 @@ struct ScenarioListView: View {
                         .buttonStyle(.plain)
                     }
                 }
-                .padding(.horizontal, 16)
+                .readableColumn()
                 .padding(.bottom, 24)
             }
             .background(Theme.canvas)
             .navigationTitle("사례 \(ScenarioLibrary.all.count)개")
             .navigationBarTitleDisplayMode(.large)
+            .toolbar {
+                if customCasePreview {
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Button("내 상황으로 연습하기", systemImage: "square.and.pencil") { writingCase = true }
+                    }
+                }
+            }
+            .sheet(isPresented: $writingCase, onDismiss: {
+                practiceTarget = writtenCase
+                writtenCase = nil
+            }) {
+                CustomCaseView { writtenCase = $0 }
+            }
             .sheet(item: $practiceTarget) { scenario in
                 PracticeView(presetScenario: scenario)
             }
@@ -75,7 +92,7 @@ struct ScenarioListView: View {
             HStack {
                 Label(scenario.category.label, systemImage: scenario.category.symbolName)
                     .font(.body.weight(.semibold))
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.muted)
                 Spacer()
                 DifficultyBadge(difficulty: scenario.difficulty)
             }
@@ -84,10 +101,10 @@ struct ScenarioListView: View {
                 .multilineTextAlignment(.leading)
             Text(scenario.relationship)
                 .font(.body)
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.muted)
             Text("\u{201C}\(scenario.utterance)\u{201D}")
                 .font(.body)
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.muted)
                 .lineLimit(2)
                 .multilineTextAlignment(.leading)
         }

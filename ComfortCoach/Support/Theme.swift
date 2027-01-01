@@ -9,6 +9,9 @@ enum Theme {
     static let mixed = Color("Mixed")
     static let poor = Color("Poor")
 
+    /// Secondary text that still meets 4.5:1 on cards and canvas.
+    static let muted = Color("Muted")
+
     static let canvas = Color(uiColor: .systemGroupedBackground)
     static let card = Color(uiColor: .secondarySystemGroupedBackground)
 
@@ -22,6 +25,14 @@ enum Theme {
 }
 
 extension View {
+    /// Keeps lines short enough to read on iPad.
+    func readableColumn() -> some View {
+        self
+            .frame(maxWidth: 680)
+            .padding(.horizontal, 16)
+            .frame(maxWidth: .infinity)
+    }
+
     /// Standard card treatment used across the app.
     func cardSurface(padding: CGFloat = 18) -> some View {
         self

@@ -31,7 +31,6 @@ struct PracticeView: View {
                     if let evaluation {
                         FeedbackView(
                             evaluation: evaluation,
-                            scenario: scenario,
                             onRetry: { resetForRetry() },
                             onNext: { loadNext() }
                         )
@@ -39,9 +38,10 @@ struct PracticeView: View {
                         responseSection
                     }
                 }
-                .padding(.horizontal, 16)
+                .readableColumn()
                 .padding(.bottom, 32)
             }
+            .defaultScrollAnchor(StagedScreen.showsWords ? UnitPoint(x: 0.5, y: 0.52) : .top)
             .background(Theme.canvas)
             .navigationTitle("연습")
             .navigationBarTitleDisplayMode(.inline)
@@ -109,15 +109,17 @@ struct PracticeView: View {
                 .disabled(transcriber.isRecording)
             }
 
-            Button {
-                showingModelAnswers = true
-            } label: {
-                Label("막히면 예시 보기", systemImage: "lightbulb")
-                    .font(.body)
+            if !scenario.isCustom {
+                Button {
+                    showingModelAnswers = true
+                } label: {
+                    Label("막히면 예시 보기", systemImage: "lightbulb")
+                        .font(.body)
+                }
+                .buttonStyle(.plain)
+                .foregroundStyle(Theme.muted)
+                .padding(.top, 4)
             }
-            .buttonStyle(.plain)
-            .foregroundStyle(.secondary)
-            .padding(.top, 4)
         }
     }
 
@@ -190,16 +192,18 @@ struct ScenarioCardView: View {
                     .padding(.horizontal, 10)
                     .padding(.vertical, 5)
                     .background(Color.accentColor.opacity(0.12), in: Capsule())
-                DifficultyBadge(difficulty: scenario.difficulty)
+                if !scenario.isCustom { DifficultyBadge(difficulty: scenario.difficulty) }
                 Spacer()
             }
 
             VStack(alignment: .leading, spacing: 6) {
                 Text(scenario.relationship)
                     .font(.body)
-                    .foregroundStyle(.secondary)
-                Text(scenario.situation)
-                    .font(.body)
+                    .foregroundStyle(Theme.muted)
+                if !scenario.situation.isEmpty {
+                    Text(scenario.situation)
+                        .font(.body)
+                }
             }
 
             Divider()
@@ -207,7 +211,7 @@ struct ScenarioCardView: View {
             VStack(alignment: .leading, spacing: 8) {
                 Text("상대가 이렇게 말합니다")
                     .font(.body.weight(.semibold))
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.muted)
                 Text("\u{201C}\(scenario.utterance)\u{201D}")
                     .font(.title3.weight(.medium))
                     .fixedSize(horizontal: false, vertical: true)
@@ -229,7 +233,7 @@ struct DifficultyBadge: View {
             }
             Text(difficulty.label)
                 .font(.body)
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.muted)
                 .padding(.leading, 4)
         }
     }
@@ -272,14 +276,14 @@ struct RecordingPanel: View {
                 Text(transcriber.isRecording ? "듣고 있습니다. 끝나면 정지를 누르세요." : "그 사람 앞이라고 생각하고 소리 내어 말해보세요")
                     .multilineTextAlignment(.center)
                     .font(.body)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.muted)
             }
 
             if !transcriber.transcript.isEmpty || isTyping {
                 VStack(alignment: .leading, spacing: 8) {
                     Text(isTyping ? "직접 입력" : "받아쓴 내용 (틀렸으면 고쳐도 됩니다)")
                         .font(.body.weight(.semibold))
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Theme.muted)
                     TextEditor(text: $editableTranscript)
                         .focused($typingFocused)
                         .frame(minHeight: 110)
@@ -303,7 +307,7 @@ struct RecordingPanel: View {
                     .font(.body)
             }
             .buttonStyle(.plain)
-            .foregroundStyle(.secondary)
+            .foregroundStyle(Theme.muted)
         }
         .cardSurface()
     }

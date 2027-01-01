@@ -29,7 +29,7 @@ struct HistoryView: View {
                                 .buttonStyle(.plain)
                             }
                         }
-                        .padding(.horizontal, 16)
+                        .readableColumn()
                         .padding(.bottom, 24)
                     }
                     .background(Theme.canvas)
@@ -60,26 +60,9 @@ struct HistoryView: View {
         VStack(alignment: .leading, spacing: 12) {
             Text("최근 흐름")
                 .font(.body.weight(.semibold))
-            Chart {
-                ForEach(Array(recent.enumerated()), id: \.element.id) { index, attempt in
-                    LineMark(
-                        x: .value("회차", index + 1),
-                        y: .value("점수", attempt.overall)
-                    )
-                    .interpolationMethod(.monotone)
-                    .foregroundStyle(Color.accentColor)
+            if recent.count > 1 { trendChart }
 
-                    PointMark(
-                        x: .value("회차", index + 1),
-                        y: .value("점수", attempt.overall)
-                    )
-                    .foregroundStyle(Theme.tint(forScore: attempt.overall))
-                }
-            }
-            .chartYScale(domain: 0...100)
-            .frame(height: 150)
-
-            HStack(spacing: 18) {
+            HStack(spacing: 8) {
                 statColumn(String(localized: "평균"), value: average(\.overall))
                 statColumn(String(localized: "따뜻함"), value: average(\.warmth), tint: Theme.warmth)
                 statColumn(String(localized: "존중"), value: average(\.respect), tint: Theme.respect)
@@ -87,6 +70,27 @@ struct HistoryView: View {
             }
         }
         .cardSurface()
+    }
+
+    private var trendChart: some View {
+        Chart {
+            ForEach(Array(recent.enumerated()), id: \.element.id) { index, attempt in
+                LineMark(
+                    x: .value("회차", index + 1),
+                    y: .value("점수", attempt.overall)
+                )
+                .interpolationMethod(.monotone)
+                .foregroundStyle(Color.accentColor)
+
+                PointMark(
+                    x: .value("회차", index + 1),
+                    y: .value("점수", attempt.overall)
+                )
+                .foregroundStyle(Theme.tint(forScore: attempt.overall))
+            }
+        }
+        .chartYScale(domain: 0...100)
+        .frame(height: 150)
     }
 
     private var habitCard: some View {
@@ -97,7 +101,7 @@ struct HistoryView: View {
             if counts.isEmpty {
                 Text("지금까지 걸린 표현이 없습니다. 더 어려운 난이도로 올려보세요.")
                     .font(.body)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.muted)
             } else {
                 ForEach(Array(counts.prefix(4))) { entry in
                     HStack(spacing: 10) {
@@ -109,12 +113,12 @@ struct HistoryView: View {
                         Spacer()
                         Text("\(entry.count)회")
                             .font(.body.monospacedDigit())
-                            .foregroundStyle(.secondary)
+                            .foregroundStyle(Theme.muted)
                     }
                 }
                 Text("가장 자주 걸리는 표현 하나만 의식해도 점수보다 실제 대화가 먼저 달라집니다.")
                     .font(.body)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.muted)
                     .padding(.top, 2)
             }
         }
@@ -138,16 +142,16 @@ struct HistoryView: View {
                     .lineLimit(1)
                 Text(attempt.transcript)
                     .font(.body)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.muted)
                     .lineLimit(1)
                 Text(attempt.createdAt.formatted(date: .abbreviated, time: .shortened))
                     .font(.body)
-                    .foregroundStyle(.tertiary)
+                    .foregroundStyle(Theme.muted)
             }
             Spacer()
             Image(systemName: "chevron.right")
                 .font(.body)
-                .foregroundStyle(.tertiary)
+                .foregroundStyle(Theme.muted)
         }
         .cardSurface(padding: 14)
     }
@@ -159,7 +163,9 @@ struct HistoryView: View {
                 .foregroundStyle(tint)
             Text(title)
                 .font(.body)
-                .foregroundStyle(.secondary)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+                .foregroundStyle(Theme.muted)
         }
         .frame(maxWidth: .infinity)
     }
@@ -205,15 +211,19 @@ struct AttemptDetailView: View {
             VStack(spacing: 18) {
                 if let scenario = ScenarioLibrary.scenario(withID: attempt.scenarioID) {
                     ScenarioCardView(scenario: scenario)
-                    if let evaluation = attempt.evaluation {
-                        FeedbackView(evaluation: evaluation, scenario: scenario)
-                    }
+                } else {
+                    Text("\u{201C}\(attempt.scenarioTitle)\u{201D}")
+                        .font(.title3.weight(.medium))
+                        .cardSurface()
+                }
+                if let evaluation = attempt.evaluation {
+                    FeedbackView(evaluation: evaluation)
                 } else {
                     Text(attempt.transcript)
                         .cardSurface()
                 }
             }
-            .padding(.horizontal, 16)
+            .readableColumn()
             .padding(.bottom, 32)
         }
         .background(Theme.canvas)

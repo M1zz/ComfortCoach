@@ -64,7 +64,7 @@ struct PrinciplesView: View {
                                 .foregroundStyle(Theme.good)
                             Text(swap.why)
                                 .font(.body)
-                                .foregroundStyle(.secondary)
+                                .foregroundStyle(Theme.muted)
                         }
                         .padding(.vertical, 4)
                     }
@@ -84,10 +84,10 @@ struct PrinciplesView: View {
                 Section {
                     Text("이 앱은 표현 패턴만 봅니다. 말투, 표정, 침묵의 길이, 두 사람이 쌓아온 시간처럼 실제로 더 중요한 것들은 점수에 들어가지 않습니다. 점수를 올리는 연습이 아니라, 내가 어떤 말버릇을 가졌는지 알아채는 도구로 쓰세요.")
                         .font(.body)
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Theme.muted)
                     Text("주변에 오래 힘들어하는 사람이 있다면, 위로와 별개로 전문가의 도움을 함께 권하는 것이 좋습니다. 듣는 사람 한 명이 감당해야 할 몫에는 한계가 있습니다.")
                         .font(.body)
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Theme.muted)
                 } header: {
                     Text("이 앱의 한계")
                 }
@@ -103,7 +103,7 @@ struct PrinciplesView: View {
                 .foregroundStyle(signal.isHelpful ? Theme.good : Theme.poor)
             Text(signal.explanation)
                 .font(.body)
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.muted)
         }
         .padding(.vertical, 3)
     }

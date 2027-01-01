@@ -2,7 +2,6 @@ import SwiftUI
 
 struct FeedbackView: View {
     let evaluation: Evaluation
-    let scenario: Scenario
     var onRetry: (() -> Void)?
     var onNext: (() -> Void)?
 
@@ -36,7 +35,7 @@ struct FeedbackView: View {
                         .contentTransition(.numericText())
                     Text("점")
                         .font(.body)
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Theme.muted)
                 }
             }
             .frame(width: 128, height: 128)
@@ -48,9 +47,10 @@ struct FeedbackView: View {
             Text(evaluation.verdict)
                 .font(.body)
                 .multilineTextAlignment(.center)
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
         }
+        .frame(maxWidth: .infinity)
         .cardSurface(padding: 22)
     }
 
@@ -64,10 +64,10 @@ struct FeedbackView: View {
                         Spacer()
                         Text("\(evaluation.score(for: axis))")
                             .font(.body.monospacedDigit())
-                            .foregroundStyle(.secondary)
+                            .foregroundStyle(Theme.muted)
                     }
                     Text(axis.question)
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Theme.muted)
                     GeometryReader { proxy in
                         ZStack(alignment: .leading) {
                             Capsule()
@@ -92,7 +92,7 @@ struct FeedbackView: View {
                 Spacer()
                 Text("\(evaluation.wordCount)단어")
                     .font(.body)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Theme.muted)
             }
             Text(TranscriptHighlighter.attributed(evaluation.transcript, hits: evaluation.hits))
                 .font(.body)
@@ -112,7 +112,7 @@ struct FeedbackView: View {
     private func legendDot(color: Color, label: String) -> some View {
         HStack(spacing: 5) {
             Circle().fill(color.opacity(0.35)).frame(width: 9, height: 9)
-            Text(label).font(.body).foregroundStyle(.secondary)
+            Text(label).font(.body).foregroundStyle(Theme.muted)
         }
     }
 
@@ -130,10 +130,10 @@ struct FeedbackView: View {
                             .font(.body.weight(.semibold))
                     }
                     Text(group.texts.map { "\u{201C}\($0)\u{201D}" }.joined(separator: " "))
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Theme.muted)
                     Text(group.signal.explanation)
                         .font(.body)
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Theme.muted)
                         .fixedSize(horizontal: false, vertical: true)
                     if let rewrite = group.rewrite {
                         HStack(alignment: .top, spacing: 6) {
@@ -167,7 +167,7 @@ struct FeedbackView: View {
         VStack(alignment: .leading, spacing: 8) {
             Label("이렇게 말했다면", systemImage: "text.bubble")
                 .font(.body.weight(.semibold))
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Theme.muted)
             Text("\u{201C}\(rewrite)\u{201D}")
                 .font(.body)
                 .fixedSize(horizontal: false, vertical: true)
@@ -203,7 +203,7 @@ struct FeedbackView: View {
     private var disclaimer: some View {
         Text("이 점수는 표현 패턴을 기준으로 한 참고용 피드백입니다. 말투, 표정, 침묵, 두 사람의 관계 같은 실제로 중요한 요소는 측정하지 못합니다. 점수를 올리는 것보다 상대를 보는 게 먼저입니다.")
             .font(.body)
-            .foregroundStyle(.tertiary)
+            .foregroundStyle(Theme.muted)
             .multilineTextAlignment(.center)
             .padding(.horizontal, 8)
     }
@@ -276,7 +276,7 @@ enum TranscriptHighlighter {
         scenario: scenario
     )
     return ScrollView {
-        FeedbackView(evaluation: evaluation, scenario: scenario)
+        FeedbackView(evaluation: evaluation)
             .padding(16)
     }
     .background(Theme.canvas)

@@ -6,6 +6,7 @@ enum StagedScreen {
     static var tab: Int { value("tab").flatMap(Int.init) ?? 0 }
     static var scenario: Scenario? { value("case").flatMap(ScenarioLibrary.scenario(withID:)) }
     static var answer: String? { value("answer") }
+    static var showsWords: Bool { value("words") != nil }
     static var opensSettings: Bool { value("settings") != nil }
 
     private static func value(_ key: String) -> String? {

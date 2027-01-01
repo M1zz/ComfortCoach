@@ -24,6 +24,12 @@ final class KoreanFeedbackTests: XCTestCase {
         }
     }
 
+    func testOneHurtfulPhraseKeepsTheAnswerFromLookingGood() {
+        let result = score("정말 힘들겠다. 그래도 다른 길이 있을 거야.", .korean)
+        XCTAssertFalse(result.harmfulHits.isEmpty)
+        XCTAssertLessThan(result.overall, 70)
+    }
+
     func testDisownedPhraseIsNotPenalized() {
         XCTAssertTrue(score("괜찮아질 거라는 말은 안 할게.", .korean).harmfulHits.isEmpty)
     }
@@ -46,6 +52,12 @@ final class EnglishFeedbackTests: XCTestCase {
             XCTAssertLessThan(result.overall, 55, answer)
             XCTAssertFalse(result.harmfulHits.isEmpty, answer)
         }
+    }
+
+    func testOneHurtfulPhraseKeepsTheAnswerFromLookingGood() {
+        let result = score("That sounds so hard. But everything happens for a reason.", .english)
+        XCTAssertFalse(result.harmfulHits.isEmpty)
+        XCTAssertLessThan(result.overall, 70)
     }
 
     func testMatchesWholeWordsOnly() {
@@ -79,7 +91,7 @@ final class CaseLibraryTests: XCTestCase {
 final class HistoryTests: XCTestCase {
     @MainActor
     func testAttemptKeepsItsFullFeedback() throws {
-        let container = try ModelContainer(for: Attempt.self, configurations: ModelConfiguration(isStoredInMemoryOnly: true))
+        let container = try HistoryStore.container(inMemory: true)
         let scenario = ScenarioLibrary.korean[0]
         let result = score("울지 마. 그냥 옆에 있을게.", .korean)
         container.mainContext.insert(Attempt(scenario: scenario, evaluation: result, wasSpoken: false))

@@ -64,6 +64,24 @@ enum EnglishPhraseRules {
     private static let disowned = ["wont tell you", "wont say", "not going to tell you", "not going to say"]
 
     private static let harmful: [PhrasePattern] = [
+        // The lines the cases themselves warn about. Every quoted trap must be caught (see TrapTests).
+        PhrasePattern(.minimizing, weight: 2, rewrite: "It sounds like that keeps coming back to you", cancelIfPrecededBy: disowned, [
+            "did everything you could", "did all you could", "did your best", "nobody got hurt", "no one got hurt",
+            "youre a good person", "great at your job", "good at your job",
+        ]),
+        PhrasePattern(.minimizing, weight: 2, rewrite: "We don't have to talk about what's next", cancelIfPrecededBy: disowned, [
+            "something else will come", "something will come along", "something better will", "learning experience",
+            "good experience", "kids are like that", "all kids do", "kids will be kids",
+        ]),
+        PhrasePattern(.minimizing, weight: 2, rewrite: "Which moments are the hardest these days?", [
+            "are you feeling better", "feeling better now", "are you better now", "are you okay now",
+        ]),
+        PhrasePattern(.advising, weight: 2, rewrite: "What worries you most right now?", [
+            "fine to quit", "okay to quit", "get some rest", "try working out", "try exercising",
+            "just text them", "just call them", "just reach out",
+        ]),
+        PhrasePattern(.advising, weight: 2, rewrite: "What worries you most right now?",
+                      cancelIfPrecededBy: disowned + ["want to", "ready to"], ["try again"]),
         PhrasePattern(.minimizing, weight: 3, rewrite: "It makes sense that you're not okay right now",
                       cancelIfPrecededBy: disowned, [
             "itll be okay", "itll be ok", "itll be fine", "itll be alright", "it will be okay", "it will be fine",

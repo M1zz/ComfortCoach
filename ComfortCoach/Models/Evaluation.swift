@@ -139,8 +139,10 @@ struct Evaluation: Codable, Hashable {
     /// A rewritten version of the user's own sentence, built from their words.
     let suggestedRewrite: String?
 
+    /// One hurtful phrase is what people remember, so an answer that has one never reaches the "good" band.
     var overall: Int {
-        Int((Double(warmth) * 0.40 + Double(respect) * 0.35 + Double(togetherness) * 0.25).rounded())
+        let average = Int((Double(warmth) * 0.40 + Double(respect) * 0.35 + Double(togetherness) * 0.25).rounded())
+        return harmfulHits.isEmpty ? average : min(average, 69)
     }
 
     func score(for axis: ScoreAxis) -> Int {
