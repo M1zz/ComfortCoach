@@ -1,0 +1,2432 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "연습": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연습"
+          }
+        }
+      }
+    },
+    "사례": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cases"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사례"
+          }
+        }
+      }
+    },
+    "기록": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기록"
+          }
+        }
+      }
+    },
+    "원칙": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Principles"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원칙"
+          }
+        }
+      }
+    },
+    "닫기": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "닫기"
+          }
+        }
+      }
+    },
+    "다른 사례": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Another case"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다른 사례"
+          }
+        }
+      }
+    },
+    "당신 차례입니다": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your turn"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "당신 차례입니다"
+          }
+        }
+      }
+    },
+    "실제로 그 사람 앞에 있다고 생각하고, 소리 내어 말해보세요. 문장을 다듬지 말고 평소 말투 그대로요.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagine they're right in front of you and say it out loud. Don't polish it. Talk the way you normally would."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실제로 그 사람 앞에 있다고 생각하고, 소리 내어 말해보세요. 문장을 다듬지 말고 평소 말투 그대로요."
+          }
+        }
+      }
+    },
+    "이 말, 위로가 됐을까?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Would this have helped?"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 말, 위로가 됐을까?"
+          }
+        }
+      }
+    },
+    "막히면 예시 보기": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stuck? See an example"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "막히면 예시 보기"
+          }
+        }
+      }
+    },
+    "상대가 이렇게 말합니다": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "They say"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상대가 이렇게 말합니다"
+          }
+        }
+      }
+    },
+    "녹음 중지": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop recording"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "녹음 중지"
+          }
+        }
+      }
+    },
+    "녹음 시작": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start recording"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "녹음 시작"
+          }
+        }
+      }
+    },
+    "듣고 있습니다. 끝나면 정지를 누르세요.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listening. Tap stop when you're done."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "듣고 있습니다. 끝나면 정지를 누르세요."
+          }
+        }
+      }
+    },
+    "마이크를 누르고 말해보세요": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap the mic and speak"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마이크를 누르고 말해보세요"
+          }
+        }
+      }
+    },
+    "직접 입력": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your answer"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "직접 입력"
+          }
+        }
+      }
+    },
+    "받아쓴 내용 (틀렸으면 고쳐도 됩니다)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What we heard (edit anything that's off)"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "받아쓴 내용 (틀렸으면 고쳐도 됩니다)"
+          }
+        }
+      }
+    },
+    "음성으로 연습하기": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice out loud"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "음성으로 연습하기"
+          }
+        }
+      }
+    },
+    "말하기 어려우면 직접 입력": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't talk right now? Type instead"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "말하기 어려우면 직접 입력"
+          }
+        }
+      }
+    },
+    "이 사례의 함정": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The trap in this case"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 사례의 함정"
+          }
+        }
+      }
+    },
+    "이렇게 말할 수도 있습니다": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You could say"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이렇게 말할 수도 있습니다"
+          }
+        }
+      }
+    },
+    "정답은 아닙니다. 상대와의 관계, 말투, 타이밍에 따라 더 나은 말이 얼마든지 있습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These aren't the right answers. Depending on your relationship, tone, and timing, there may be far better ones."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "정답은 아닙니다. 상대와의 관계, 말투, 타이밍에 따라 더 나은 말이 얼마든지 있습니다."
+          }
+        }
+      }
+    },
+    "이번에 볼 것": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What to watch for"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이번에 볼 것"
+          }
+        }
+      }
+    },
+    "힌트": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "힌트"
+          }
+        }
+      }
+    },
+    "사례 %lld개": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Cases"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사례 %lld개"
+          }
+        }
+      }
+    },
+    "전체": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전체"
+          }
+        }
+      }
+    },
+    "상실": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loss"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상실"
+          }
+        }
+      }
+    },
+    "실패": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setbacks"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실패"
+          }
+        }
+      }
+    },
+    "관계": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relationships"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "관계"
+          }
+        }
+      }
+    },
+    "건강": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Health"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "건강"
+          }
+        }
+      }
+    },
+    "일": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Work"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일"
+          }
+        }
+      }
+    },
+    "가족": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Family"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가족"
+          }
+        }
+      }
+    },
+    "자책": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Self-blame"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자책"
+          }
+        }
+      }
+    },
+    "설명하기 어려운": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard to explain"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설명하기 어려운"
+          }
+        }
+      }
+    },
+    "기본": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Easy"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본"
+          }
+        }
+      }
+    },
+    "보통": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medium"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보통"
+          }
+        }
+      }
+    },
+    "어려움": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "어려움"
+          }
+        }
+      }
+    },
+    "점": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "points"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "점"
+          }
+        }
+      }
+    },
+    "당신이 한 말": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you said"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "당신이 한 말"
+          }
+        }
+      }
+    },
+    "%lld단어": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld word"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld words"
+                }
+              }
+            }
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld단어"
+          }
+        }
+      }
+    },
+    "도움이 된 표현": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Helped"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도움이 된 표현"
+          }
+        }
+      }
+    },
+    "걸리는 표현": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Got in the way"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "걸리는 표현"
+          }
+        }
+      }
+    },
+    "짚어볼 부분": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Worth a closer look"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "짚어볼 부분"
+          }
+        }
+      }
+    },
+    "딱 하나만 바꾼다면": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you change one thing"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "딱 하나만 바꾼다면"
+          }
+        }
+      }
+    },
+    "이렇게 말했다면": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you could have said"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이렇게 말했다면"
+          }
+        }
+      }
+    },
+    "다시 말하기": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 말하기"
+          }
+        }
+      }
+    },
+    "다음 사례": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next case"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다음 사례"
+          }
+        }
+      }
+    },
+    "이 점수는 표현 패턴을 기준으로 한 참고용 피드백입니다. 말투, 표정, 침묵, 두 사람의 관계 같은 실제로 중요한 요소는 측정하지 못합니다. 점수를 올리는 것보다 상대를 보는 게 먼저입니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This score only looks at patterns in your words. It can't measure tone, expression, silence, or the relationship between you, and those matter more. Look at the person before the number."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 점수는 표현 패턴을 기준으로 한 참고용 피드백입니다. 말투, 표정, 침묵, 두 사람의 관계 같은 실제로 중요한 요소는 측정하지 못합니다. 점수를 올리는 것보다 상대를 보는 게 먼저입니다."
+          }
+        }
+      }
+    },
+    "아직 연습 기록이 없습니다": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No practice yet"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 연습 기록이 없습니다"
+          }
+        }
+      }
+    },
+    "연습 탭에서 사례 하나에 답해보면 여기에 쌓입니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Answer a case in the Practice tab and it will show up here."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연습 탭에서 사례 하나에 답해보면 여기에 쌓입니다."
+          }
+        }
+      }
+    },
+    "전체 삭제": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete All"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전체 삭제"
+          }
+        }
+      }
+    },
+    "최근 흐름": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent trend"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최근 흐름"
+          }
+        }
+      }
+    },
+    "회차": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Round"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "회차"
+          }
+        }
+      }
+    },
+    "점수": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Score"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "점수"
+          }
+        }
+      }
+    },
+    "평균": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Average"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "평균"
+          }
+        }
+      }
+    },
+    "따뜻함": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warmth"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "따뜻함"
+          }
+        }
+      }
+    },
+    "존중": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respect"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "존중"
+          }
+        }
+      }
+    },
+    "함께함": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presence"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "함께함"
+          }
+        }
+      }
+    },
+    "반복되는 습관": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Habits that repeat"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "반복되는 습관"
+          }
+        }
+      }
+    },
+    "지금까지 걸린 표현이 없습니다. 더 어려운 난이도로 올려보세요.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing has gotten in the way so far. Try a harder case."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금까지 걸린 표현이 없습니다. 더 어려운 난이도로 올려보세요."
+          }
+        }
+      }
+    },
+    "%lld회": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld×"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld회"
+          }
+        }
+      }
+    },
+    "가장 자주 걸리는 표현 하나만 의식해도 점수보다 실제 대화가 먼저 달라집니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notice just the one that comes up most, and your real conversations will change before your score does."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "가장 자주 걸리는 표현 하나만 의식해도 점수보다 실제 대화가 먼저 달라집니다."
+          }
+        }
+      }
+    },
+    "괜찮아질 거야": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It'll be okay"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "괜찮아질 거야"
+          }
+        }
+      }
+    },
+    "지금은 안 괜찮은 게 당연해": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It makes sense that you're not okay right now"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금은 안 괜찮은 게 당연해"
+          }
+        }
+      }
+    },
+    "미래를 약속하는 대신 현재를 인정합니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It acknowledges the present instead of promising a future."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "미래를 약속하는 대신 현재를 인정합니다."
+          }
+        }
+      }
+    },
+    "그래도 너는 ○○ 있잖아": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At least you still have…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "그래도 너는 ○○ 있잖아"
+          }
+        }
+      }
+    },
+    "그렇게 느낄 만하네": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It makes sense that you feel that way"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "그렇게 느낄 만하네"
+          }
+        }
+      }
+    },
+    "감정에 반박하지 않습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It doesn't argue with the feeling."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "감정에 반박하지 않습니다."
+          }
+        }
+      }
+    },
+    "내 친구도 비슷했는데…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The same thing happened to a friend of mine…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내 친구도 비슷했는데…"
+          }
+        }
+      }
+    },
+    "더 얘기해봐, 그래서 어떻게 됐어?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tell me more. What happened then?"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "더 얘기해봐, 그래서 어떻게 됐어?"
+          }
+        }
+      }
+    },
+    "이야기의 주인공을 돌려줍니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It gives the story back to them."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이야기의 주인공을 돌려줍니다."
+          }
+        }
+      }
+    },
+    "왜 그렇게까지 생각해?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Why would you even think that?"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "왜 그렇게까지 생각해?"
+          }
+        }
+      }
+    },
+    "어느 부분이 제일 힘들어?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What's the hardest part?"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "어느 부분이 제일 힘들어?"
+          }
+        }
+      }
+    },
+    "심문 대신 초대가 됩니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It invites instead of interrogating."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "심문 대신 초대가 됩니다."
+          }
+        }
+      }
+    },
+    "울지 마": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't cry"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "울지 마"
+          }
+        }
+      }
+    },
+    "울어도 돼": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It's okay to cry"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "울어도 돼"
+          }
+        }
+      }
+    },
+    "슬픔은 표현될수록 짧아집니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sadness passes sooner when it's allowed out."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "슬픔은 표현될수록 짧아집니다."
+          }
+        }
+      }
+    },
+    "필요하면 연락해": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Call me if you need anything"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "필요하면 연락해"
+          }
+        }
+      }
+    },
+    "내일 저녁 7시에 밥 사러 갈게, 싫으면 말해": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I'll bring dinner tomorrow at seven. Just say so if you'd rather I didn't"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내일 저녁 7시에 밥 사러 갈게, 싫으면 말해"
+          }
+        }
+      }
+    },
+    "상대가 결정할 일을 남기지 않습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It doesn't leave them with one more thing to decide."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상대가 결정할 일을 남기지 않습니다."
+          }
+        }
+      }
+    },
+    "힘내": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stay strong"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "힘내"
+          }
+        }
+      }
+    },
+    "지금 제일 버거운 게 뭐야?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What feels heaviest right now?"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금 제일 버거운 게 뭐야?"
+          }
+        }
+      }
+    },
+    "부담을 더 얹지 않습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It doesn't add to the load."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "부담을 더 얹지 않습니다."
+          }
+        }
+      }
+    },
+    "이 앱이 높게 보는 것": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What earns points"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 앱이 높게 보는 것"
+          }
+        }
+      }
+    },
+    "이 앱이 감점하는 것": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What loses points"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 앱이 감점하는 것"
+          }
+        }
+      }
+    },
+    "바로 쓰는 치환표": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Say this instead"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "바로 쓰는 치환표"
+          }
+        }
+      }
+    },
+    "조언하고 싶은 충동이 들면 먼저 물어보세요. “그냥 들어주면 될까, 아니면 같이 방법 생각해볼까?” 이 한 문장이 위로가 어긋나는 경우의 대부분을 막아줍니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you feel the urge to give advice, ask first. “Do you want me to just listen, or think it through with you?” That one question prevents most of the ways comfort goes wrong."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "조언하고 싶은 충동이 들면 먼저 물어보세요. “그냥 들어주면 될까, 아니면 같이 방법 생각해볼까?” 이 한 문장이 위로가 어긋나는 경우의 대부분을 막아줍니다."
+          }
+        }
+      }
+    },
+    "상대를 빨리 괜찮게 만들려는 조급함은 대개 상대의 고통을 보는 내가 불편해서 생깁니다. 그 불편함을 견디고 옆에 있는 것 자체가 위로의 본체입니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The rush to make someone feel better usually comes from our own discomfort at seeing them hurt. Sitting with that discomfort and staying is what comfort really is."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상대를 빨리 괜찮게 만들려는 조급함은 대개 상대의 고통을 보는 내가 불편해서 생깁니다. 그 불편함을 견디고 옆에 있는 것 자체가 위로의 본체입니다."
+          }
+        }
+      }
+    },
+    "기억할 두 가지": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two things to remember"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기억할 두 가지"
+          }
+        }
+      }
+    },
+    "이 앱은 표현 패턴만 봅니다. 말투, 표정, 침묵의 길이, 두 사람이 쌓아온 시간처럼 실제로 더 중요한 것들은 점수에 들어가지 않습니다. 점수를 올리는 연습이 아니라, 내가 어떤 말버릇을 가졌는지 알아채는 도구로 쓰세요.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This app only looks at patterns in your words. Tone, expression, how long a silence lasts, and the years you've shared all matter more, and none of them are in the score. Use it to notice your habits, not to chase points."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 앱은 표현 패턴만 봅니다. 말투, 표정, 침묵의 길이, 두 사람이 쌓아온 시간처럼 실제로 더 중요한 것들은 점수에 들어가지 않습니다. 점수를 올리는 연습이 아니라, 내가 어떤 말버릇을 가졌는지 알아채는 도구로 쓰세요."
+          }
+        }
+      }
+    },
+    "주변에 오래 힘들어하는 사람이 있다면, 위로와 별개로 전문가의 도움을 함께 권하는 것이 좋습니다. 듣는 사람 한 명이 감당해야 할 몫에는 한계가 있습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If someone close to you has been struggling for a long time, encourage them to get professional help as well. There's a limit to what one listener can carry."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "주변에 오래 힘들어하는 사람이 있다면, 위로와 별개로 전문가의 도움을 함께 권하는 것이 좋습니다. 듣는 사람 한 명이 감당해야 할 몫에는 한계가 있습니다."
+          }
+        }
+      }
+    },
+    "이 앱의 한계": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What this app can't do"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 앱의 한계"
+          }
+        }
+      }
+    },
+    "감정 인정": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acknowledging"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "감정 인정"
+          }
+        }
+      }
+    },
+    "열린 질문": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open question"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "열린 질문"
+          }
+        }
+      }
+    },
+    "곁에 있기": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Being there"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "곁에 있기"
+          }
+        }
+      }
+    },
+    "정직한 머뭇거림": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Honest hesitation"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "정직한 머뭇거림"
+          }
+        }
+      }
+    },
+    "축소·성급한 긍정": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimizing"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "축소·성급한 긍정"
+          }
+        }
+      }
+    },
+    "판단·훈계": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Judging"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "판단·훈계"
+          }
+        }
+      }
+    },
+    "허락 없는 조언": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unasked advice"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "허락 없는 조언"
+          }
+        }
+      }
+    },
+    "주제 가로채기": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Making it about you"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "주제 가로채기"
+          }
+        }
+      }
+    },
+    "감정 차단": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shutting down"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "감정 차단"
+          }
+        }
+      }
+    },
+    "상대의 감정에 이름을 붙이고 그럴 만하다고 말해주는 표현입니다. 위로의 핵심이고, 이것 하나만 있어도 대화가 무너지지 않습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naming what they feel and saying it makes sense. This is the heart of comfort. With this alone, a conversation holds together."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상대의 감정에 이름을 붙이고 그럴 만하다고 말해주는 표현입니다. 위로의 핵심이고, 이것 하나만 있어도 대화가 무너지지 않습니다."
+          }
+        }
+      }
+    },
+    "닫힌 질문이 아니라 더 말하게 하는 질문입니다. 상대가 스스로 정리할 시간을 만들어 줍니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A question that opens things up rather than closing them. It gives them time to sort it out for themselves."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "닫힌 질문이 아니라 더 말하게 하는 질문입니다. 상대가 스스로 정리할 시간을 만들어 줍니다."
+          }
+        }
+      }
+    },
+    "말이 아니라 존재로 하는 위로입니다. 특히 \"필요하면 연락해\"가 아니라 시점과 행동이 정해진 제안이 효과적입니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comfort through being there, not through words. Offers with a time and an action work far better than \"Call me if you need anything.\""
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "말이 아니라 존재로 하는 위로입니다. 특히 \"필요하면 연락해\"가 아니라 시점과 행동이 정해진 제안이 효과적입니다."
+          }
+        }
+      }
+    },
+    "모르겠다고 말하는 건 약점이 아닙니다. 어설픈 정답보다 훨씬 잘 닿습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saying you don't know isn't a weakness. It reaches people better than a clumsy answer."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모르겠다고 말하는 건 약점이 아닙니다. 어설픈 정답보다 훨씬 잘 닿습니다."
+          }
+        }
+      }
+    },
+    "지금의 고통을 건너뛰고 결말부터 말하는 표현입니다. 위로하려는 의도와 반대로, 감정이 부정당했다는 느낌을 줍니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skipping past the pain to the ending. You mean to comfort, but it feels like being told the feeling is wrong."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금의 고통을 건너뛰고 결말부터 말하는 표현입니다. 위로하려는 의도와 반대로, 감정이 부정당했다는 느낌을 줍니다."
+          }
+        }
+      }
+    },
+    "상대의 선택이나 감정을 평가하는 표현입니다. 위로를 구하러 온 사람이 방어를 시작하게 만듭니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evaluating their choices or feelings. Someone who came for comfort starts defending themselves."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상대의 선택이나 감정을 평가하는 표현입니다. 위로를 구하러 온 사람이 방어를 시작하게 만듭니다."
+          }
+        }
+      }
+    },
+    "묻지 않은 해결책입니다. 필요할 수도 있지만, 먼저 물어보지 않으면 \"내 말은 안 들었구나\"로 전달됩니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A solution nobody asked for. It might be useful, but unless you ask first, it sounds like \"I wasn't listening.\""
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "묻지 않은 해결책입니다. 필요할 수도 있지만, 먼저 물어보지 않으면 \"내 말은 안 들었구나\"로 전달됩니다."
+          }
+        }
+      }
+    },
+    "공감하려고 꺼낸 내 경험이 대화의 주인공을 바꿔버립니다. 짧게 스치면 괜찮지만 길어지면 위로가 사라집니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You share your own experience to relate, and the story becomes yours. A brief mention is fine. Any longer and the comfort is gone."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "공감하려고 꺼낸 내 경험이 대화의 주인공을 바꿔버립니다. 짧게 스치면 괜찮지만 길어지면 위로가 사라집니다."
+          }
+        }
+      }
+    },
+    "감정 표현 자체를 멈추라는 신호입니다. 슬픔은 표현될수록 짧아지는데, 이 표현은 반대로 작동합니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A signal to stop feeling out loud. Sadness passes sooner when it's expressed, and this does the opposite."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "감정 표현 자체를 멈추라는 신호입니다. 슬픔은 표현될수록 짧아지는데, 이 표현은 반대로 작동합니다."
+          }
+        }
+      }
+    },
+    "상대의 감정을 인정했는가": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Did you acknowledge how they feel?"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상대의 감정을 인정했는가"
+          }
+        }
+      }
+    },
+    "판단하거나 고치려 들지 않았는가": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Did you hold back from judging or fixing?"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "판단하거나 고치려 들지 않았는가"
+          }
+        }
+      }
+    },
+    "상대의 이야기에 머물렀는가": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Did you stay with their story?"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상대의 이야기에 머물렀는가"
+          }
+        }
+      }
+    },
+    "잘 닿았습니다": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That reached them"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "잘 닿았습니다"
+          }
+        }
+      }
+    },
+    "대체로 좋습니다": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostly good"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대체로 좋습니다"
+          }
+        }
+      }
+    },
+    "절반쯤 닿았습니다": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halfway there"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "절반쯤 닿았습니다"
+          }
+        }
+      }
+    },
+    "의도는 좋았지만": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You meant well"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "의도는 좋았지만"
+          }
+        }
+      }
+    },
+    "다시 해봐요": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Let's try again"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 해봐요"
+          }
+        }
+      }
+    },
+    "너무 짧습니다. 짧은 말이 나쁜 건 아니지만, 이 정도로는 상대가 혼자라는 느낌을 벗어나기 어렵습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That's very short. Short isn't bad, but this may still leave them feeling alone."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "너무 짧습니다. 짧은 말이 나쁜 건 아니지만, 이 정도로는 상대가 혼자라는 느낌을 벗어나기 어렵습니다."
+          }
+        }
+      }
+    },
+    "감정 표현을 멈추게 하는 말이 들어 있습니다. 다른 부분이 아무리 좋아도 이 한마디가 대화를 닫습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something here tells them to stop feeling. However good the rest is, that one line closes the conversation."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "감정 표현을 멈추게 하는 말이 들어 있습니다. 다른 부분이 아무리 좋아도 이 한마디가 대화를 닫습니다."
+          }
+        }
+      }
+    },
+    "판단이 섞였습니다. 위로를 구하러 온 사람은 여기서 방어를 시작합니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There's some judgment in this. It's the point where someone looking for comfort starts to defend themselves."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "판단이 섞였습니다. 위로를 구하러 온 사람은 여기서 방어를 시작합니다."
+          }
+        }
+      }
+    },
+    "고통을 건너뛰고 결말부터 말했습니다. 의도는 위로인데 전달은 부정에 가깝습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You skipped the pain and went straight to the ending. You meant comfort, but it lands closer to denial."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "고통을 건너뛰고 결말부터 말했습니다. 의도는 위로인데 전달은 부정에 가깝습니다."
+          }
+        }
+      }
+    },
+    "이야기의 주인공이 중간에 바뀌었습니다. 공감하려고 꺼낸 내 경험이 자리를 차지했습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The story changed hands halfway through. The experience you shared to relate took over."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이야기의 주인공이 중간에 바뀌었습니다. 공감하려고 꺼낸 내 경험이 자리를 차지했습니다."
+          }
+        }
+      }
+    },
+    "듣기 없이 바로 해결로 넘어갔습니다. 조언은 허락을 받은 뒤에 훨씬 잘 먹힙니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You went straight to fixing without listening first. Advice lands much better once they've said yes to it."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "듣기 없이 바로 해결로 넘어갔습니다. 조언은 허락을 받은 뒤에 훨씬 잘 먹힙니다."
+          }
+        }
+      }
+    },
+    "나쁜 말은 없지만, 감정을 인정하는 문장이 한 줄도 없습니다. 위로의 뼈대가 빠진 상태입니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing here hurts, but nothing acknowledges how they feel either. The backbone of comfort is missing."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "나쁜 말은 없지만, 감정을 인정하는 문장이 한 줄도 없습니다. 위로의 뼈대가 빠진 상태입니다."
+          }
+        }
+      }
+    },
+    "감정을 인정하고 곁에 있겠다는 말까지 닿았습니다. 위로의 기본형이 갖춰졌습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You acknowledged the feeling and offered to be there. That's the basic shape of comfort."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "감정을 인정하고 곁에 있겠다는 말까지 닿았습니다. 위로의 기본형이 갖춰졌습니다."
+          }
+        }
+      }
+    },
+    "감정을 알아준 부분이 있습니다. 여기에 한 가지만 더 얹으면 충분합니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You noticed how they feel. Add just one more thing and it's enough."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "감정을 알아준 부분이 있습니다. 여기에 한 가지만 더 얹으면 충분합니다."
+          }
+        }
+      }
+    },
+    "울지 마, 그만해 같은 말을 빼세요. 대신 \"울어도 돼\" 한마디면 충분합니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave out lines like \"Don't cry\" or \"Let it go.\" A simple \"It's okay to cry\" is enough."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "울지 마, 그만해 같은 말을 빼세요. 대신 \"울어도 돼\" 한마디면 충분합니다."
+          }
+        }
+      }
+    },
+    "\"왜 그랬어\"를 \"어떻게 하다 그렇게 됐어?\"로 바꾸세요. 같은 질문인데 한쪽만 심문처럼 들립니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn \"Why did you do that?\" into \"How did it happen?\" It's the same question, but only one sounds like an interrogation."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\"왜 그랬어\"를 \"어떻게 하다 그렇게 됐어?\"로 바꾸세요. 같은 질문인데 한쪽만 심문처럼 들립니다."
+          }
+        }
+      }
+    },
+    "\"괜찮아질 거야\"를 \"지금은 안 괜찮은 게 당연해\"로 바꾸세요. 미래 대신 현재를 말해주는 겁니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn \"It'll be okay\" into \"It makes sense that you're not okay right now.\" Talk about now instead of later."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\"괜찮아질 거야\"를 \"지금은 안 괜찮은 게 당연해\"로 바꾸세요. 미래 대신 현재를 말해주는 겁니다."
+          }
+        }
+      }
+    },
+    "내 경험은 한 문장으로 줄이고 바로 되돌리세요. \"…그래서 네 얘기 더 듣고 싶어.\"": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep your own experience to one sentence and hand it straight back. \"…so I'd like to hear more about yours.\""
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내 경험은 한 문장으로 줄이고 바로 되돌리세요. \"…그래서 네 얘기 더 듣고 싶어.\""
+          }
+        }
+      }
+    },
+    "조언 전에 한 번 물어보세요. \"그냥 들어주면 될까, 아니면 같이 방법 생각해볼까?\"": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask once before you advise. \"Do you want me to just listen, or think it through with you?\""
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "조언 전에 한 번 물어보세요. \"그냥 들어주면 될까, 아니면 같이 방법 생각해볼까?\""
+          }
+        }
+      }
+    },
+    "상대의 감정에 이름을 붙여 되돌려주세요. \"…그게 제일 서운했던 거네.\" 이 한 문장이 대화의 절반입니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name the feeling and give it back. \"That must have hurt the most.\" That one sentence is half the conversation."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "상대의 감정에 이름을 붙여 되돌려주세요. \"…그게 제일 서운했던 거네.\" 이 한 문장이 대화의 절반입니다."
+          }
+        }
+      }
+    },
+    "한 문장만 더 붙여보세요. 감정을 알아준 다음에 오는 짧은 침묵도 위로지만, 말이 너무 적으면 회피로 읽힙니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add one more sentence. A short silence after you've acknowledged them can comfort too, but too few words can look like avoidance."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "한 문장만 더 붙여보세요. 감정을 알아준 다음에 오는 짧은 침묵도 위로지만, 말이 너무 적으면 회피로 읽힙니다."
+          }
+        }
+      }
+    },
+    "끝에 구체적인 제안을 하나 붙이세요. \"필요하면 연락해\"가 아니라 \"내일 저녁에 밥 사러 갈게\"처럼요.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "End with one concrete offer. Not \"Call me if you need anything,\" but \"I'll bring dinner tomorrow night.\""
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "끝에 구체적인 제안을 하나 붙이세요. \"필요하면 연락해\"가 아니라 \"내일 저녁에 밥 사러 갈게\"처럼요."
+          }
+        }
+      }
+    },
+    "열린 질문을 하나 넣어보세요. \"어느 부분이 제일 힘들어?\" 정도면 상대가 계속 말할 수 있습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try one open question. \"What's the hardest part?\" is enough to let them keep talking."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "열린 질문을 하나 넣어보세요. \"어느 부분이 제일 힘들어?\" 정도면 상대가 계속 말할 수 있습니다."
+          }
+        }
+      }
+    },
+    "지금 방식을 유지하세요. 다음엔 더 어려운 난이도에서 같은 균형을 낼 수 있는지 확인해보면 좋겠습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep doing what you're doing. Next time, see if you can find the same balance in a harder case."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금 방식을 유지하세요. 다음엔 더 어려운 난이도에서 같은 균형을 낼 수 있는지 확인해보면 좋겠습니다."
+          }
+        }
+      }
+    },
+    "음성 인식 권한이 필요합니다. 설정 앱에서 허용하거나, 아래에서 직접 입력해 연습할 수 있습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speech recognition needs your permission. Allow it in Settings, or type your answer below."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "음성 인식 권한이 필요합니다. 설정 앱에서 허용하거나, 아래에서 직접 입력해 연습할 수 있습니다."
+          }
+        }
+      }
+    },
+    "마이크 권한이 필요합니다. 설정 앱에서 허용하거나, 아래에서 직접 입력해 연습할 수 있습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The microphone needs your permission. Allow it in Settings, or type your answer below."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마이크 권한이 필요합니다. 설정 앱에서 허용하거나, 아래에서 직접 입력해 연습할 수 있습니다."
+          }
+        }
+      }
+    },
+    "지금은 음성 인식을 쓸 수 없습니다. 직접 입력해서 연습해 주세요.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speech recognition isn't available right now. Type your answer instead."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금은 음성 인식을 쓸 수 없습니다. 직접 입력해서 연습해 주세요."
+          }
+        }
+      }
+    },
+    "인식에 실패했습니다. 다시 시도하거나 직접 입력해 주세요.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We couldn't make that out. Try again or type your answer."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "인식에 실패했습니다. 다시 시도하거나 직접 입력해 주세요."
+          }
+        }
+      }
+    },
+    "녹음을 시작하지 못했습니다. 직접 입력해서 연습해 주세요.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recording couldn't start. Type your answer instead."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "녹음을 시작하지 못했습니다. 직접 입력해서 연습해 주세요."
+          }
+        }
+      }
+    }
+  }
+}

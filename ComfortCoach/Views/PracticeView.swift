@@ -41,7 +41,7 @@ struct PracticeView: View {
                 .padding(.bottom, 32)
             }
             .background(Theme.canvas)
-            .navigationTitle(isEmbedded ? "연습" : "위로 연습")
+            .navigationTitle("연습")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 if isEmbedded {
@@ -78,10 +78,10 @@ struct PracticeView: View {
         VStack(spacing: 16) {
             VStack(alignment: .leading, spacing: 10) {
                 Label("당신 차례입니다", systemImage: "quote.bubble")
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundStyle(.secondary)
                 Text("실제로 그 사람 앞에 있다고 생각하고, 소리 내어 말해보세요. 문장을 다듬지 말고 평소 말투 그대로요.")
-                    .font(.callout)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
             .cardSurface()
@@ -111,7 +111,7 @@ struct PracticeView: View {
                 showingModelAnswers = true
             } label: {
                 Label("막히면 예시 보기", systemImage: "lightbulb")
-                    .font(.subheadline)
+                    .font(.body)
             }
             .buttonStyle(.plain)
             .foregroundStyle(.secondary)
@@ -180,8 +180,8 @@ struct ScenarioCardView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(spacing: 8) {
-                Label(scenario.category.rawValue, systemImage: scenario.category.symbolName)
-                    .font(.caption.weight(.semibold))
+                Label(scenario.category.label, systemImage: scenario.category.symbolName)
+                    .font(.body.weight(.semibold))
                     .padding(.horizontal, 10)
                     .padding(.vertical, 5)
                     .background(Color.accentColor.opacity(0.12), in: Capsule())
@@ -191,17 +191,17 @@ struct ScenarioCardView: View {
 
             VStack(alignment: .leading, spacing: 6) {
                 Text(scenario.relationship)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                 Text(scenario.situation)
-                    .font(.callout)
+                    .font(.body)
             }
 
             Divider()
 
             VStack(alignment: .leading, spacing: 8) {
                 Text("상대가 이렇게 말합니다")
-                    .font(.caption.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundStyle(.secondary)
                 Text("\u{201C}\(scenario.utterance)\u{201D}")
                     .font(.title3.weight(.medium))
@@ -223,7 +223,7 @@ struct DifficultyBadge: View {
                     .frame(width: 6, height: 6)
             }
             Text(difficulty.label)
-                .font(.caption2)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .padding(.leading, 4)
         }
@@ -266,14 +266,14 @@ struct RecordingPanel: View {
                 .accessibilityLabel(transcriber.isRecording ? "녹음 중지" : "녹음 시작")
 
                 Text(transcriber.isRecording ? "듣고 있습니다. 끝나면 정지를 누르세요." : "마이크를 누르고 말해보세요")
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
 
             if !transcriber.transcript.isEmpty || isTyping {
                 VStack(alignment: .leading, spacing: 8) {
                     Text(isTyping ? "직접 입력" : "받아쓴 내용 (틀렸으면 고쳐도 됩니다)")
-                        .font(.caption.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundStyle(.secondary)
                     TextEditor(text: $editableTranscript)
                         .focused($typingFocused)
@@ -295,7 +295,7 @@ struct RecordingPanel: View {
                 }
             } label: {
                 Label(isTyping ? "음성으로 연습하기" : "말하기 어려우면 직접 입력", systemImage: isTyping ? "mic" : "keyboard")
-                    .font(.subheadline)
+                    .font(.body)
             }
             .buttonStyle(.plain)
             .foregroundStyle(.secondary)
@@ -307,7 +307,7 @@ struct RecordingPanel: View {
         HStack(alignment: .top, spacing: 8) {
             Image(systemName: symbol)
             Text(message)
-                .font(.footnote)
+                .font(.body)
                 .fixedSize(horizontal: false, vertical: true)
         }
         .foregroundStyle(Theme.mixed)
@@ -350,7 +350,7 @@ struct ModelAnswerSheet: View {
             List {
                 Section {
                     Text(scenario.trap)
-                        .font(.callout)
+                        .font(.body)
                 } header: {
                     Text("이 사례의 함정")
                 }
@@ -358,7 +358,7 @@ struct ModelAnswerSheet: View {
                 Section {
                     ForEach(Array(scenario.modelAnswers.enumerated()), id: \.offset) { _, answer in
                         Text("\u{201C}\(answer)\u{201D}")
-                            .font(.callout)
+                            .font(.body)
                             .padding(.vertical, 4)
                     }
                 } header: {
@@ -370,7 +370,7 @@ struct ModelAnswerSheet: View {
                 Section {
                     ForEach(scenario.focusPoints, id: \.self) { point in
                         Label(point, systemImage: "checkmark.circle")
-                            .font(.callout)
+                            .font(.body)
                     }
                 } header: {
                     Text("이번에 볼 것")

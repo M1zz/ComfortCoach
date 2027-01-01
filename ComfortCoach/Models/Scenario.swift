@@ -13,6 +13,20 @@ enum ScenarioCategory: String, Codable, CaseIterable, Identifiable {
 
     var id: String { rawValue }
 
+    /// The raw value is what history stores; this is what people read.
+    var label: String {
+        switch self {
+        case .loss: return String(localized: "상실")
+        case .failure: return String(localized: "실패")
+        case .relationship: return String(localized: "관계")
+        case .health: return String(localized: "건강")
+        case .work: return String(localized: "일")
+        case .family: return String(localized: "가족")
+        case .selfBlame: return String(localized: "자책")
+        case .vague: return String(localized: "설명하기 어려운")
+        }
+    }
+
     var symbolName: String {
         switch self {
         case .loss: return "leaf"
@@ -36,9 +50,9 @@ enum Difficulty: Int, Codable, CaseIterable, Comparable, Identifiable {
 
     var label: String {
         switch self {
-        case .easy: return "기본"
-        case .medium: return "보통"
-        case .hard: return "어려움"
+        case .easy: return String(localized: "기본")
+        case .medium: return String(localized: "보통")
+        case .hard: return String(localized: "어려움")
         }
     }
 

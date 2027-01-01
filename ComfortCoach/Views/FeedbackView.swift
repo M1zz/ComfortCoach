@@ -35,7 +35,7 @@ struct FeedbackView: View {
                         .font(.system(size: 40, weight: .bold, design: .rounded))
                         .contentTransition(.numericText())
                     Text("점")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }
@@ -46,7 +46,7 @@ struct FeedbackView: View {
                 .foregroundStyle(evaluation.gradeTint)
 
             Text(evaluation.verdict)
-                .font(.callout)
+                .font(.body)
                 .multilineTextAlignment(.center)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
@@ -60,15 +60,14 @@ struct FeedbackView: View {
                 VStack(alignment: .leading, spacing: 6) {
                     HStack {
                         Text(axis.label)
-                            .font(.subheadline.weight(.semibold))
-                        Text(axis.question)
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
+                            .font(.body.weight(.semibold))
                         Spacer()
                         Text("\(evaluation.score(for: axis))")
-                            .font(.subheadline.monospacedDigit())
+                            .font(.body.monospacedDigit())
                             .foregroundStyle(.secondary)
                     }
+                    Text(axis.question)
+                        .foregroundStyle(.secondary)
                     GeometryReader { proxy in
                         ZStack(alignment: .leading) {
                             Capsule()
@@ -89,10 +88,10 @@ struct FeedbackView: View {
         VStack(alignment: .leading, spacing: 10) {
             HStack {
                 Text("당신이 한 말")
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                 Spacer()
                 Text("\(evaluation.wordCount)단어")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
             Text(TranscriptHighlighter.attributed(evaluation.transcript, hits: evaluation.hits))
@@ -101,8 +100,8 @@ struct FeedbackView: View {
 
             if !evaluation.hits.isEmpty {
                 HStack(spacing: 14) {
-                    legendDot(color: Theme.good, label: "도움이 된 표현")
-                    legendDot(color: Theme.poor, label: "걸리는 표현")
+                    legendDot(color: Theme.good, label: String(localized: "도움이 된 표현"))
+                    legendDot(color: Theme.poor, label: String(localized: "걸리는 표현"))
                 }
                 .padding(.top, 2)
             }
@@ -113,14 +112,14 @@ struct FeedbackView: View {
     private func legendDot(color: Color, label: String) -> some View {
         HStack(spacing: 5) {
             Circle().fill(color.opacity(0.35)).frame(width: 9, height: 9)
-            Text(label).font(.caption2).foregroundStyle(.secondary)
+            Text(label).font(.body).foregroundStyle(.secondary)
         }
     }
 
     private var signalsCard: some View {
         VStack(alignment: .leading, spacing: 14) {
             Text("짚어볼 부분")
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
 
             ForEach(groupedSignals, id: \.signal) { group in
                 VStack(alignment: .leading, spacing: 6) {
@@ -128,24 +127,20 @@ struct FeedbackView: View {
                         Image(systemName: group.signal.symbolName)
                             .foregroundStyle(group.signal.isHelpful ? Theme.good : Theme.poor)
                         Text(group.signal.label)
-                            .font(.callout.weight(.semibold))
-                        Spacer()
-                        Text(group.texts.map { "\u{201C}\($0)\u{201D}" }.joined(separator: " "))
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-                            .lineLimit(1)
-                            .truncationMode(.head)
+                            .font(.body.weight(.semibold))
                     }
+                    Text(group.texts.map { "\u{201C}\($0)\u{201D}" }.joined(separator: " "))
+                        .foregroundStyle(.secondary)
                     Text(group.signal.explanation)
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
                     if let rewrite = group.rewrite {
                         HStack(alignment: .top, spacing: 6) {
                             Image(systemName: "arrow.turn.down.right")
-                                .font(.caption)
+                                .font(.body)
                             Text("\u{201C}\(rewrite)\u{201D}")
-                                .font(.footnote.weight(.medium))
+                                .font(.body.weight(.medium))
                         }
                         .foregroundStyle(Theme.respect)
                     }
@@ -159,10 +154,10 @@ struct FeedbackView: View {
     private var oneChangeCard: some View {
         VStack(alignment: .leading, spacing: 8) {
             Label("딱 하나만 바꾼다면", systemImage: "target")
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundStyle(Theme.respect)
             Text(evaluation.oneChange)
-                .font(.callout)
+                .font(.body)
                 .fixedSize(horizontal: false, vertical: true)
         }
         .cardSurface()
@@ -171,10 +166,10 @@ struct FeedbackView: View {
     private func rewriteCard(_ rewrite: String) -> some View {
         VStack(alignment: .leading, spacing: 8) {
             Label("이렇게 말했다면", systemImage: "text.bubble")
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundStyle(.secondary)
             Text("\u{201C}\(rewrite)\u{201D}")
-                .font(.callout)
+                .font(.body)
                 .fixedSize(horizontal: false, vertical: true)
         }
         .cardSurface()
@@ -207,7 +202,7 @@ struct FeedbackView: View {
 
     private var disclaimer: some View {
         Text("이 점수는 표현 패턴을 기준으로 한 참고용 피드백입니다. 말투, 표정, 침묵, 두 사람의 관계 같은 실제로 중요한 요소는 측정하지 못합니다. 점수를 올리는 것보다 상대를 보는 게 먼저입니다.")
-            .font(.caption2)
+            .font(.body)
             .foregroundStyle(.tertiary)
             .multilineTextAlignment(.center)
             .padding(.horizontal, 8)

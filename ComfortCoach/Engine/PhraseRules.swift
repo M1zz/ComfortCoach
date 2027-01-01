@@ -4,24 +4,39 @@ import Foundation
 ///
 /// Korean speech recognition spaces words inconsistently ("그럴 만해" vs "그럴만해"),
 /// so matching happens on a space-stripped copy while `map` keeps the offsets
-/// needed to highlight the original text.
+/// needed to highlight the original text. English keeps single spaces instead,
+/// because there a phrase only counts when it lands on whole words.
 struct NormalizedText {
     let original: String
     let stripped: String
     private let map: [Int]
+    private let language: PracticeLanguage
 
-    init(_ text: String) {
+    init(_ text: String, language: PracticeLanguage = .current) {
         let chars = Array(text)
         var strippedChars: [Character] = []
         var map: [Int] = []
         for (index, char) in chars.enumerated() {
-            if char.isWhitespace || char.isPunctuation || char.isMathSymbol { continue }
-            strippedChars.append(char)
+            let isSeparator = char.isWhitespace || char.isPunctuation || char.isMathSymbol
+            switch language {
+            case .korean:
+                if isSeparator { continue }
+                strippedChars.append(char)
+            case .english:
+                if char == "'" || char == "\u{2019}" { continue }
+                if isSeparator {
+                    if strippedChars.isEmpty || strippedChars.last == " " { continue }
+                    strippedChars.append(" ")
+                } else {
+                    strippedChars.append(Character(char.lowercased()))
+                }
+            }
             map.append(index)
         }
         self.original = text
         self.stripped = String(strippedChars)
         self.map = map
+        self.language = language
     }
 
     var isEmpty: Bool { stripped.isEmpty }
@@ -41,13 +56,14 @@ struct NormalizedText {
     /// All non-overlapping occurrences of `needle` in the stripped text.
     func occurrences(of needle: String) -> [Range<Int>] {
         let haystack = Array(stripped)
-        let pattern = Array(needle.filter { !$0.isWhitespace })
+        let pattern = language == .korean ? Array(needle.filter { !$0.isWhitespace }) : Array(needle)
         guard !pattern.isEmpty, haystack.count >= pattern.count else { return [] }
 
         var results: [Range<Int>] = []
         var index = 0
         while index <= haystack.count - pattern.count {
-            if Array(haystack[index..<(index + pattern.count)]) == pattern {
+            if Array(haystack[index..<(index + pattern.count)]) == pattern,
+               isWholeWord(index..<(index + pattern.count), in: haystack) {
                 results.append(index..<(index + pattern.count))
                 index += pattern.count
             } else {
@@ -55,6 +71,19 @@ struct NormalizedText {
             }
         }
         return results
+    }
+
+    private func isWholeWord(_ range: Range<Int>, in chars: [Character]) -> Bool {
+        guard language == .english else { return true }
+        let startsClean = range.lowerBound == 0 || chars[range.lowerBound - 1] == " "
+        let endsClean = range.upperBound == chars.count || chars[range.upperBound] == " "
+        return startsClean && endsClean
+    }
+
+    /// The words just before a match, for phrases that are being disowned.
+    func text(before range: Range<Int>, length: Int = 24) -> String {
+        let chars = Array(stripped)
+        return String(chars[max(0, range.lowerBound - length)..<range.lowerBound])
     }
 
     /// Looks a short distance past a match — used to cancel false positives such
@@ -81,7 +110,10 @@ struct NormalizedText {
             let needle = Array(follower)
             guard !needle.isEmpty, window.count >= needle.count else { continue }
             for offset in 0...(window.count - needle.count) {
-                guard Array(window[offset..<(offset + needle.count)]) == needle else { continue }
+                let found = offset..<(offset + needle.count)
+                guard Array(window[found]) == needle,
+                      isWholeWord((start + found.lowerBound)..<(start + found.upperBound), in: chars)
+                else { continue }
                 let candidate = start + offset + needle.count
                 if best == nil || candidate < best! { best = candidate }
                 break
@@ -100,13 +132,15 @@ struct PhrasePattern {
     let weight: Int
     let rewrite: String?
     var cancelIfFollowedBy: [String] = []
+    var cancelIfPrecededBy: [String] = []
 
-    init(_ signal: Signal, weight: Int = 2, rewrite: String? = nil, cancelIfFollowedBy: [String] = [], _ keywords: [String]) {
+    init(_ signal: Signal, weight: Int = 2, rewrite: String? = nil, cancelIfFollowedBy: [String] = [], cancelIfPrecededBy: [String] = [], _ keywords: [String]) {
         self.signal = signal
         self.keywords = keywords
         self.weight = weight
         self.rewrite = rewrite
         self.cancelIfFollowedBy = cancelIfFollowedBy
+        self.cancelIfPrecededBy = cancelIfPrecededBy
     }
 }
 

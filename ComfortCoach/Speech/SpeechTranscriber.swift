@@ -3,7 +3,7 @@ import Foundation
 import Observation
 import Speech
 
-/// Live Korean dictation for the practice screen.
+/// Live dictation for the practice screen.
 ///
 /// On-device recognition is requested whenever the device supports it, so a
 /// practice session normally never leaves the phone. When it is unsupported the
@@ -26,7 +26,7 @@ final class SpeechTranscriber {
     private(set) var level: Double = 0
     private(set) var isOnDevice: Bool = false
 
-    private let recognizer = SFSpeechRecognizer(locale: Locale(identifier: "ko-KR"))
+    private let recognizer = SFSpeechRecognizer(locale: PracticeLanguage.current.speechLocale)
     private let audioEngine = AVAudioEngine()
     private var request: SFSpeechAudioBufferRecognitionRequest?
     private var task: SFSpeechRecognitionTask?
@@ -44,7 +44,7 @@ final class SpeechTranscriber {
             }
         }
         guard speechGranted else {
-            status = .denied("음성 인식 권한이 필요합니다. 설정 앱에서 허용하거나, 아래에서 직접 입력해 연습할 수 있습니다.")
+            status = .denied(String(localized: "음성 인식 권한이 필요합니다. 설정 앱에서 허용하거나, 아래에서 직접 입력해 연습할 수 있습니다."))
             return false
         }
 
@@ -54,7 +54,7 @@ final class SpeechTranscriber {
             }
         }
         guard micGranted else {
-            status = .denied("마이크 권한이 필요합니다. 설정 앱에서 허용하거나, 아래에서 직접 입력해 연습할 수 있습니다.")
+            status = .denied(String(localized: "마이크 권한이 필요합니다. 설정 앱에서 허용하거나, 아래에서 직접 입력해 연습할 수 있습니다."))
             return false
         }
 
@@ -67,7 +67,7 @@ final class SpeechTranscriber {
         guard !isRecording else { return }
         guard await requestPermissions() else { return }
         guard let recognizer, recognizer.isAvailable else {
-            status = .failed("지금은 음성 인식을 쓸 수 없습니다. 직접 입력해서 연습해 주세요.")
+            status = .failed(String(localized: "지금은 음성 인식을 쓸 수 없습니다. 직접 입력해서 연습해 주세요."))
             return
         }
 
@@ -118,14 +118,14 @@ final class SpeechTranscriber {
                         // A cancelled task after stop() is expected; only surface
                         // errors that arrive while still recording.
                         if self.isRecording, self.transcript.isEmpty {
-                            self.status = .failed("인식에 실패했습니다. 다시 시도하거나 직접 입력해 주세요.")
+                            self.status = .failed(String(localized: "인식에 실패했습니다. 다시 시도하거나 직접 입력해 주세요."))
                         }
                         self.finishAudio()
                     }
                 }
             }
         } catch {
-            status = .failed("녹음을 시작하지 못했습니다. 직접 입력해서 연습해 주세요.")
+            status = .failed(String(localized: "녹음을 시작하지 못했습니다. 직접 입력해서 연습해 주세요."))
             finishAudio()
         }
     }

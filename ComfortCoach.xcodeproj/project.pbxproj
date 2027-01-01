@@ -137,9 +137,9 @@
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "위로 연습";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "연습한 위로의 말을 듣고 피드백을 드리기 위해 마이크를 사용합니다. 녹음 파일은 저장하지 않습니다.";
-				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "말한 내용을 글로 옮겨 어떤 표현을 썼는지 분석하기 위해 음성 인식을 사용합니다. 기기가 지원하면 온디바이스 인식을 사용합니다.";
+				INFOPLIST_KEY_CFBundleDisplayName = "Comfort Coach";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Your microphone is used to hear the comforting words you practice and give you feedback. Recordings are never saved.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Speech recognition turns what you say into text so the app can look at the words you used. It runs on your device when supported.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -169,9 +169,9 @@
 				DEVELOPMENT_TEAM = QGAQ3AY3R3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "위로 연습";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "연습한 위로의 말을 듣고 피드백을 드리기 위해 마이크를 사용합니다. 녹음 파일은 저장하지 않습니다.";
-				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "말한 내용을 글로 옮겨 어떤 표현을 썼는지 분석하기 위해 음성 인식을 사용합니다. 기기가 지원하면 온디바이스 인식을 사용합니다.";
+				INFOPLIST_KEY_CFBundleDisplayName = "Comfort Coach";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Your microphone is used to hear the comforting words you practice and give you feedback. Recordings are never saved.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Speech recognition turns what you say into text so the app can look at the words you used. It runs on your device when supported.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

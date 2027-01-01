@@ -2,7 +2,9 @@ import Foundation
 
 enum ScenarioLibrary {
 
-    static let all: [Scenario] = [
+    static let all: [Scenario] = PracticeLanguage.current == .korean ? korean : english
+
+    static let korean: [Scenario] = [
 
         Scenario(
             id: "loss-pet",
@@ -71,7 +73,7 @@ enum ScenarioLibrary {
             utterance: "이번엔 진짜 될 줄 알았는데. 나 이제 그만해야 되나 봐요.",
             trap: "\"한 번 더 해봐\"도 \"그만해도 돼\"도 모두 결정을 대신하는 말입니다.",
             modelAnswers: [
-                "얼마나 준비했는지 내가 아는데. 지금은 그만할지 말지 정하지 말고 좀 쉬자.",
+                "얼마나 준비했는지 내가 아는데. 그만할지 말지는 지금 안 정해도 돼. 좀 쉬자.",
                 "이번엔 될 것 같았던 만큼 더 아프겠다. 결과 보고 나서 지금까지 뭐 했어?"
             ],
             focusPoints: [
@@ -319,7 +321,7 @@ enum ScenarioLibrary {
             trap: "\"넌 착한 사람이야\"는 자기비난을 반박할 뿐, 죄책감을 다루지는 못합니다.",
             modelAnswers: [
                 "사과하고도 관계가 안 돌아오는 게 제일 답답하지. 그 사람한텐 뭐라고 했어?",
-                "못된 사람은 이렇게까지 곱씹지도 않아. 지금 제일 걱정되는 게 뭐야?"
+                "이렇게까지 곱씹을 만큼 속상했구나. 지금 제일 걱정되는 게 뭐야?"
             ],
             focusPoints: [
                 "자기비난을 급하게 부정하지 않기",

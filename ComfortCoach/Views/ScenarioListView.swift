@@ -39,11 +39,11 @@ struct ScenarioListView: View {
     private var categoryChips: some View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 8) {
-                chip(title: "전체", isSelected: selectedCategory == nil, symbol: "square.grid.2x2") {
+                chip(title: String(localized: "전체"), isSelected: selectedCategory == nil, symbol: "square.grid.2x2") {
                     selectedCategory = nil
                 }
                 ForEach(ScenarioCategory.allCases) { category in
-                    chip(title: category.rawValue,
+                    chip(title: category.label,
                          isSelected: selectedCategory == category,
                          symbol: category.symbolName) {
                         selectedCategory = selectedCategory == category ? nil : category
@@ -58,7 +58,7 @@ struct ScenarioListView: View {
     private func chip(title: String, isSelected: Bool, symbol: String, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             Label(title, systemImage: symbol)
-                .font(.subheadline.weight(.medium))
+                .font(.body.weight(.medium))
                 .padding(.horizontal, 12)
                 .padding(.vertical, 8)
                 .background(
@@ -73,8 +73,8 @@ struct ScenarioListView: View {
     private func scenarioRow(_ scenario: Scenario) -> some View {
         VStack(alignment: .leading, spacing: 8) {
             HStack {
-                Label(scenario.category.rawValue, systemImage: scenario.category.symbolName)
-                    .font(.caption2.weight(.semibold))
+                Label(scenario.category.label, systemImage: scenario.category.symbolName)
+                    .font(.body.weight(.semibold))
                     .foregroundStyle(.secondary)
                 Spacer()
                 DifficultyBadge(difficulty: scenario.difficulty)
@@ -83,10 +83,10 @@ struct ScenarioListView: View {
                 .font(.headline)
                 .multilineTextAlignment(.leading)
             Text(scenario.relationship)
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
             Text("\u{201C}\(scenario.utterance)\u{201D}")
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .lineLimit(2)
                 .multilineTextAlignment(.leading)

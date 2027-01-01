@@ -59,7 +59,7 @@ struct HistoryView: View {
     private var trendCard: some View {
         VStack(alignment: .leading, spacing: 12) {
             Text("최근 흐름")
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
             Chart {
                 ForEach(Array(recent.enumerated()), id: \.element.id) { index, attempt in
                     LineMark(
@@ -80,10 +80,10 @@ struct HistoryView: View {
             .frame(height: 150)
 
             HStack(spacing: 18) {
-                statColumn("평균", value: average(\.overall))
-                statColumn("따뜻함", value: average(\.warmth), tint: Theme.warmth)
-                statColumn("존중", value: average(\.respect), tint: Theme.respect)
-                statColumn("함께함", value: average(\.togetherness), tint: Theme.togetherness)
+                statColumn(String(localized: "평균"), value: average(\.overall))
+                statColumn(String(localized: "따뜻함"), value: average(\.warmth), tint: Theme.warmth)
+                statColumn(String(localized: "존중"), value: average(\.respect), tint: Theme.respect)
+                statColumn(String(localized: "함께함"), value: average(\.togetherness), tint: Theme.togetherness)
             }
         }
         .cardSurface()
@@ -93,10 +93,10 @@ struct HistoryView: View {
         let counts = harmfulCounts()
         return VStack(alignment: .leading, spacing: 10) {
             Text("반복되는 습관")
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
             if counts.isEmpty {
                 Text("지금까지 걸린 표현이 없습니다. 더 어려운 난이도로 올려보세요.")
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             } else {
                 ForEach(Array(counts.prefix(4))) { entry in
@@ -105,15 +105,15 @@ struct HistoryView: View {
                             .foregroundStyle(Theme.poor)
                             .frame(width: 22)
                         Text(entry.signal.label)
-                            .font(.callout)
+                            .font(.body)
                         Spacer()
                         Text("\(entry.count)회")
-                            .font(.callout.monospacedDigit())
+                            .font(.body.monospacedDigit())
                             .foregroundStyle(.secondary)
                     }
                 }
                 Text("가장 자주 걸리는 표현 하나만 의식해도 점수보다 실제 대화가 먼저 달라집니다.")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .padding(.top, 2)
             }
@@ -134,19 +134,19 @@ struct HistoryView: View {
 
             VStack(alignment: .leading, spacing: 4) {
                 Text(attempt.scenarioTitle)
-                    .font(.subheadline.weight(.medium))
+                    .font(.body.weight(.medium))
                     .lineLimit(1)
                 Text(attempt.transcript)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .lineLimit(1)
                 Text(attempt.createdAt.formatted(date: .abbreviated, time: .shortened))
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundStyle(.tertiary)
             }
             Spacer()
             Image(systemName: "chevron.right")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.tertiary)
         }
         .cardSurface(padding: 14)
@@ -158,7 +158,7 @@ struct HistoryView: View {
                 .font(.headline.monospacedDigit())
                 .foregroundStyle(tint)
             Text(title)
-                .font(.caption2)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity)
