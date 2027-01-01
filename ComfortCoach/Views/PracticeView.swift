@@ -1,3 +1,4 @@
+import LeeoKit
 import SwiftData
 import SwiftUI
 
@@ -13,6 +14,7 @@ struct PracticeView: View {
     @State private var editableTranscript: String = ""
     @State private var evaluation: Evaluation?
     @State private var showingModelAnswers = false
+    @State private var showingSettings = false
     @State private var wasSpoken = true
     @State private var isTyping = false
     @State private var didLoad = false
@@ -49,6 +51,10 @@ struct PracticeView: View {
                         Button("닫기") { dismiss() }
                     }
                 } else {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Button("설정", systemImage: "gearshape") { showingSettings = true }
+                            .disabled(transcriber.isRecording)
+                    }
                     ToolbarItem(placement: .topBarTrailing) {
                         Button {
                             loadNext()
@@ -59,6 +65,7 @@ struct PracticeView: View {
                     }
                 }
             }
+            .sheet(isPresented: $showingSettings) { SettingsView() }
             .sheet(isPresented: $showingModelAnswers) {
                 ModelAnswerSheet(scenario: scenario)
             }
@@ -142,6 +149,9 @@ struct PracticeView: View {
         let attempt = Attempt(scenario: scenario, evaluation: result, wasSpoken: wasSpoken && !isTyping)
         modelContext.insert(attempt)
         try? modelContext.save()
+
+        LeeoAnalyticsCenter.track(.coreAction("practice"))
+        if result.overall >= 70 { LeeoEngagement.shared.registerSignificantEvent() }
     }
 
     private func resetForRetry() {
@@ -255,6 +265,7 @@ struct RecordingPanel: View {
                 .accessibilityLabel(transcriber.isRecording ? "녹음 중지" : "녹음 시작")
 
                 Text(transcriber.isRecording ? "듣고 있습니다. 끝나면 정지를 누르세요." : "그 사람 앞이라고 생각하고 소리 내어 말해보세요")
+                    .multilineTextAlignment(.center)
                     .font(.body)
                     .foregroundStyle(.secondary)
             }

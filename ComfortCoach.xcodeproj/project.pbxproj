@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CC0000000000000000000303 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = CC0000000000000000000302 /* LeeoKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		CC0000000000000000000203 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -40,6 +44,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CC0000000000000000000303 /* LeeoKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -92,6 +97,7 @@
 			);
 			name = ComfortCoach;
 			packageProductDependencies = (
+				CC0000000000000000000302 /* LeeoKit */,
 			);
 			productName = ComfortCoach;
 			productReference = CC0000000000000000000101 /* ComfortCoach.app */;
@@ -147,6 +153,9 @@
 			);
 			mainGroup = CC0000000000000000000104;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CC0000000000000000000301 /* XCRemoteSwiftPackageReference "LeeoKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = CC0000000000000000000105 /* Products */;
 			projectDirPath = "";
@@ -223,6 +232,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				CODE_SIGN_ENTITLEMENTS = ComfortCoach/ComfortCoach.entitlements;
 				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.comfortcoach;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -253,6 +263,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				CODE_SIGN_ENTITLEMENTS = ComfortCoach/ComfortCoach.entitlements;
 				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.comfortcoach;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -443,6 +454,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CC0000000000000000000301 /* XCRemoteSwiftPackageReference "LeeoKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CC0000000000000000000302 /* LeeoKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC0000000000000000000301 /* XCRemoteSwiftPackageReference "LeeoKit" */;
+			productName = LeeoKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = CC0000000000000000000109 /* Project object */;
 }

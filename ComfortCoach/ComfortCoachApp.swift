@@ -1,3 +1,4 @@
+import LeeoKit
 import SwiftData
 import SwiftUI
 
@@ -16,9 +17,16 @@ struct ComfortCoachApp: App {
         }
     }()
 
+    init() {
+        LeeoKit.bootstrap(ComfortSpec.self)
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()
+                .leeoCelebrations(appName: ComfortSpec.displayName)
+                .leeoSatisfactionCheck(ComfortSpec.self)
+                .leeoFeedbackReplyNotice(ComfortSpec.self)
         }
         .modelContainer(container)
     }
