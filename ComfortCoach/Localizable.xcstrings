@@ -104,40 +104,6 @@
         }
       }
     },
-    "당신 차례입니다": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Your turn"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "당신 차례입니다"
-          }
-        }
-      }
-    },
-    "실제로 그 사람 앞에 있다고 생각하고, 소리 내어 말해보세요. 문장을 다듬지 말고 평소 말투 그대로요.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Imagine they're right in front of you and say it out loud. Don't polish it. Talk the way you normally would."
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "실제로 그 사람 앞에 있다고 생각하고, 소리 내어 말해보세요. 문장을 다듬지 말고 평소 말투 그대로요."
-          }
-        }
-      }
-    },
     "이 말, 위로가 됐을까?": {
       "extractionState": "manual",
       "localizations": {
@@ -236,23 +202,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "듣고 있습니다. 끝나면 정지를 누르세요."
-          }
-        }
-      }
-    },
-    "마이크를 누르고 말해보세요": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap the mic and speak"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "마이크를 누르고 말해보세요"
           }
         }
       }
@@ -2424,6 +2373,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "녹음을 시작하지 못했습니다. 직접 입력해서 연습해 주세요."
+          }
+        }
+      }
+    },
+    "그 사람 앞이라고 생각하고 소리 내어 말해보세요": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagine they're in front of you and say it out loud"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "그 사람 앞이라고 생각하고 소리 내어 말해보세요"
           }
         }
       }

@@ -1,0 +1,49 @@
+{
+  "features": [
+    {
+      "id": "korean-feedback",
+      "title": "한국어 피드백",
+      "test": "ComfortCoachTests/KoreanFeedbackTests",
+      "steps": [
+        "한국어로 사례 하나에 답한다"
+      ],
+      "expect": "위로가 되는 말은 점수가 높고, 상처가 되는 말은 짚어 준다"
+    },
+    {
+      "id": "english-feedback",
+      "title": "영어 피드백",
+      "test": "ComfortCoachTests/EnglishFeedbackTests",
+      "steps": [
+        "영어로 사례 하나에 답한다"
+      ],
+      "expect": "위로가 되는 말은 점수가 높고, 상처가 되는 말은 짚어 준다"
+    },
+    {
+      "id": "cases",
+      "title": "사례 보기",
+      "test": "ComfortCoachTests/CaseLibraryTests",
+      "steps": [
+        "다른 사례 단추를 누른다"
+      ],
+      "expect": "두 언어 모두 사례 18개가 있고, 누를 때마다 다른 사례가 나온다"
+    },
+    {
+      "id": "history",
+      "title": "연습 기록",
+      "test": "ComfortCoachTests/HistoryTests",
+      "steps": [
+        "답을 채점받고 기록 탭을 연다"
+      ],
+      "expect": "방금 한 말과 피드백이 그대로 남아 있다"
+    },
+    {
+      "id": "speech",
+      "title": "말한 내용 받아쓰기",
+      "steps": [
+        "실제 아이폰에서 마이크를 누르고 한 문장을 말한다",
+        "정지를 누른다"
+      ],
+      "expect": "말한 문장이 글로 나온다"
+    }
+  ]
+}

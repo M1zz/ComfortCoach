@@ -76,16 +76,6 @@ struct PracticeView: View {
     @ViewBuilder
     private var responseSection: some View {
         VStack(spacing: 16) {
-            VStack(alignment: .leading, spacing: 10) {
-                Label("당신 차례입니다", systemImage: "quote.bubble")
-                    .font(.body.weight(.semibold))
-                    .foregroundStyle(.secondary)
-                Text("실제로 그 사람 앞에 있다고 생각하고, 소리 내어 말해보세요. 문장을 다듬지 말고 평소 말투 그대로요.")
-                    .font(.body)
-                    .foregroundStyle(.secondary)
-            }
-            .cardSurface()
-
             RecordingPanel(
                 transcriber: transcriber,
                 isTyping: $isTyping,
@@ -256,7 +246,6 @@ struct RecordingPanel: View {
                         Circle()
                             .fill(transcriber.isRecording ? Theme.poor : Color.accentColor)
                             .frame(width: 78, height: 78)
-                            .shadow(color: .black.opacity(0.12), radius: 8, y: 4)
                         Image(systemName: transcriber.isRecording ? "stop.fill" : "mic.fill")
                             .font(.system(size: 28, weight: .semibold))
                             .foregroundStyle(.white)
@@ -265,7 +254,7 @@ struct RecordingPanel: View {
                 .buttonStyle(.plain)
                 .accessibilityLabel(transcriber.isRecording ? "녹음 중지" : "녹음 시작")
 
-                Text(transcriber.isRecording ? "듣고 있습니다. 끝나면 정지를 누르세요." : "마이크를 누르고 말해보세요")
+                Text(transcriber.isRecording ? "듣고 있습니다. 끝나면 정지를 누르세요." : "그 사람 앞이라고 생각하고 소리 내어 말해보세요")
                     .font(.body)
                     .foregroundStyle(.secondary)
             }
