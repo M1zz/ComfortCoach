@@ -73,7 +73,12 @@ struct PracticeView: View {
         .onAppear {
             guard !didLoad else { return }
             didLoad = true
-            scenario = presetScenario ?? ScenarioLibrary.random()
+            scenario = presetScenario ?? StagedScreen.scenario ?? ScenarioLibrary.random()
+            showingSettings = StagedScreen.opensSettings
+            if let answer = StagedScreen.answer {
+                editableTranscript = answer
+                evaluateResponse()
+            }
         }
         .onDisappear { transcriber.reset() }
     }

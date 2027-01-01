@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct RootView: View {
-    @State private var selection = 0
+    @State private var selection = StagedScreen.tab
 
     var body: some View {
         TabView(selection: $selection) {
